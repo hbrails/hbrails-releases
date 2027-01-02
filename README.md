@@ -7,7 +7,7 @@ or visit [hbRails Documentation](https://github.com/hbrails/hbrails-docs) for in
 
 | Version | Platform | Download |
 | --- | --- | --- |
-| None published | - | - |
+| 0.1.19 | linux-aarch64 | [Release](https://github.com/hbrails/hbrails-releases/releases/tag/v0.1.19) |
 
 ## CANDIDATE
 
